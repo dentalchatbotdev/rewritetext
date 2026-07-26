@@ -1,0 +1,15 @@
+{
+  "name": "rewritetext",
+  "version": "1.0.0",
+  "description": "Free AI paraphrasing tool. Rewrite sentences, paragraphs, or articles in seconds.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1"
+  },
+  "private": true
+}

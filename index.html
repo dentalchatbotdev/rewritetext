@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RewriteText – Free AI paraphrasing tool</title>
+    <meta name="description" content="Fast, private AI grammar checker. No sign-up needed. Your text is never stored.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1a1a2e">
+    <meta property="og:title" content="RewriteText – Free AI Grammar Checker">
+    <meta property="og:description" content="Free AI grammar checker. No signup, no tracking, no storage. Your text is never stored.">
+    <meta property="og:url" content="https://rewritetext.pages.dev">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <link rel="canonical" href="https://rewritetext.pages.dev">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "RewriteText",
+        "url": "https://rewritetext.pages.dev",
+        "description": "Free AI grammar checker. No signup, no tracking, no storage.",
+        "applicationCategory": "Utility",
+        "operatingSystem": "All"
+    }
+    </script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header role="banner">
+        <h1>RewriteText</h1>
+        <p>Free AI paraphrasing tool – free, private.</p>
+    </header>
+    <main role="main" id="main-content" tabindex="-1">
+        <section aria-label="Grammar checker input">
+            <label for="input-text" class="sr-only">Enter your text</label>
+            <textarea id="input-text" rows="8" ="Paste or type your text here to rewrite... (max 2000 characters)..." aria-required="true" maxlength="2100"></textarea>
+            <div id="char-count" aria-live="polite">0/2000</div>
+            <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+                <button id="check-btn" type="button" aria-label="Check grammar" class="btn-primary">Check Grammar</button>
+                <span id="loading-spinner" style="display:none;" aria-hidden="true">Checking...</span>
+            </div>
+            <div id="result" aria-live="polite" role="status" style="display:none;"></div>
+        </section>
+        <section aria-label="How it works" class="info-section">
+            <h2>How It Works</h2>
+            <ol>
+                <li>Paste or type your text (up to 2000 characters).</li>
+                <li>Click <strong>Check Grammar</strong>.</li>
+                <li>Get your corrected text instantly.</li>
+            </ol>
+            <p>Your text is never stored or shared.</p>
+        </section>
+        <section aria-label="Embed on your site" class="info-section">
+            <h2>Add to Your Site</h2>
+            <p>One line of code adds a grammar checker to any website:</p>
+            <pre style="background:#f5f5f5;padding:0.75rem;border-radius:6px;overflow-x:auto;font-size:0.85rem;"><code>&lt;script src="https://rewritetext.pages.dev/widget.js"&gt;&lt;/script&gt;</code></pre>
+        </section>
+        <section aria-label="Upgrade option" class="pro-section" id="pro-section">
+            <h2>Unlock Pro</h2>
+            <p><strong>RewriteText Pro</strong> — <strong>$5/month</strong> — removes the character limit, adds style and tone suggestions, and lets you export to PDF.</p>
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:0.5rem;">
+                <a href="https://buy.https://buy.stripe.com/bJe28saSs8Ka6j9bi9a3u04" target="_blank" rel="noopener noreferrer" class="btn-primary" style="text-decoration:none;">Upgrade to Pro</a>
+            </div>
+            <div style="margin-top:1rem;padding-top:1rem;border-top:1px solid var(--border);">
+                <p style="font-size:0.9rem;opacity:0.8;margin-bottom:0.5rem;">Get notified about updates, tips, and Pro discounts:</p>
+                <form id="email-form" style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+                    <input type="email" id="email-input" ="your@email.com" required style="flex:1;min-width:180px;padding:0.6rem;font-size:0.9rem;border:2px solid var(--border);border-radius:6px;background:var(--bg);color:var(--text);">
+                    <button type="submit" class="btn-primary" style="padding:0.6rem 1.2rem;font-size:0.9rem;">Join</button>
+                </form>
+                <div id="email-status" style="font-size:0.85rem;margin-top:0.4rem;display:none;"></div>
+            </div>
+        </section>
+    </main>
+    <footer role="contentinfo">
+        <p><strong>Privacy:</strong> We do not store, share, or train on your text. Your data is processed in real-time and immediately discarded. No cookies, no tracking, no accounts.</p>
+        <p>&copy; 2026 RewriteText.</p>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
